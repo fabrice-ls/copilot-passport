@@ -1,0 +1,12 @@
+name: Copilot Passport
+description: Check for Copilot instructions and share a dad joke.
+
+outputs:
+  has-passport:
+    description: "Whether .github/copilot-instructions.md is a file: true or false."
+  joke:
+    description: "A random dad joke."
+
+runs:
+  using: node24
+  main: dist/index.js
