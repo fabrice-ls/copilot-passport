@@ -2,6 +2,8 @@
 
 # 🛂 Copilot Passport
 
+[![Joke Action](https://github.com/fabrice-ls/copilot-passport/actions/workflows/joke-action.yml/badge.svg)](https://github.com/fabrice-ls/copilot-passport/actions/workflows/joke-action.yml)
+
 <img src=".github/images/copilot-passport.png" alt="A cheerful robot traveler holding up an approved passport at passport control" width="600" />
 
 **Papers, please! 🧳**
