@@ -1,6 +1,6 @@
 {
-  "name": "skills-write-javascript-actions",
-  "version": "1.0.0",
+  "name": "copilot-passport",
+  "version": "1.0.1",
   "description": "<img src=\"https://octodex.github.com/images/Professortocat_v2.png\" align=\"right\" height=\"200px\" />",
   "main": "index.js",
   "scripts": {
@@ -10,16 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fabrice-ls/skills-write-javascript-actions.git"
+    "url": "git+https://github.com/fabrice-ls/copilot-passport.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/fabrice-ls/skills-write-javascript-actions/issues"
+    "url": "https://github.com/fabrice-ls/copilot-passport/issues"
   },
-  "homepage": "https://github.com/fabrice-ls/skills-write-javascript-actions#readme",
+  "homepage": "https://github.com/fabrice-ls/copilot-passport#readme",
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@vercel/ncc": "^0.45.1",
